@@ -1,0 +1,346 @@
+{
+ "esquema": 1,
+ "app": "lkn-control-de-costos",
+ "plantilla": "terrendis",
+ "capcalera": {
+  "obra": "0011416 Xarxa de Calor d'Amposta",
+  "projecte": "Tubería preaislada",
+  "client": "",
+  "contacte": "",
+  "pressupost": "",
+  "data": "2024-10-21",
+  "observacions": [
+   "Precios por metrajes y cantidades definidas.",
+   "Única entrega. Entrega sobre tráiler.",
+   "Se considera dirección de destino sin limitación de acceso para tráiler.",
+   "Es responsabilidad del cliente la revisión y validación de las cantidades ofertadas.",
+   "Puntos fijos: la instalación de puntos fijos adecuadamente anclados a las extremidades del sistema es obligatoria.",
+   "Tapones retráctiles: para prevenir la penetración de aguas se deben usar tapones retráctiles en las extremidades no adheridas.",
+   "Precios netos (€/ud.). Impuestos no incluidos. Validez de la oferta: 60 días."
+  ]
+ },
+ "params": {
+  "tap_entrada": "proteccio",
+  "valvules_branca": false,
+  "sobrant_m": 2,
+  "tram_curt_m": 1,
+  "tram_curt_long_m": 1.5,
+  "max_rotllo_m": 100,
+  "coef_pvp": 4.4,
+  "dto1": 60,
+  "dto1_canonada": 60,
+  "dto1_accessoris": 60,
+  "dto2": 0,
+  "marge_minim": 0.25,
+  "transport": 0
+ },
+ "xarxa": {
+  "punts": [
+   {
+    "id": "SC",
+    "tipus": "edifici",
+    "nom": "Sala de Calderes"
+   },
+   {
+    "id": "EM",
+    "tipus": "edifici",
+    "nom": "Estadi Municipal"
+   },
+   {
+    "id": "1.1",
+    "tipus": "arqueta",
+    "nom": ""
+   },
+   {
+    "id": "P",
+    "tipus": "edifici",
+    "nom": "Piscina"
+   },
+   {
+    "id": "A",
+    "tipus": "unio",
+    "nom": ""
+   },
+   {
+    "id": "1.2",
+    "tipus": "arqueta",
+    "nom": ""
+   },
+   {
+    "id": "R",
+    "tipus": "edifici",
+    "nom": "Residència"
+   },
+   {
+    "id": "1.3",
+    "tipus": "arqueta",
+    "nom": ""
+   },
+   {
+    "id": "CT",
+    "tipus": "edifici",
+    "nom": "Centre de Tecnificació",
+    "tap": "retractil"
+   },
+   {
+    "id": "B",
+    "tipus": "unio",
+    "nom": ""
+   },
+   {
+    "id": "C",
+    "tipus": "unio",
+    "nom": ""
+   },
+   {
+    "id": "D",
+    "tipus": "unio",
+    "nom": ""
+   },
+   {
+    "id": "1.4",
+    "tipus": "arqueta",
+    "nom": "",
+    "previsions": [
+     {
+      "rosca": "1.25",
+      "colze": false
+     }
+    ]
+   },
+   {
+    "id": "2.1",
+    "tipus": "arqueta",
+    "nom": ""
+   },
+   {
+    "id": "Pv",
+    "tipus": "edifici",
+    "nom": "Pavelló",
+    "tap": "retractil"
+   },
+   {
+    "id": "AVF",
+    "tipus": "arqueta",
+    "nom": "Arqueta VF",
+    "valvules": true
+   },
+   {
+    "id": "2.2",
+    "tipus": "arqueta",
+    "nom": "",
+    "previsions": [
+     {
+      "rosca": "1.5",
+      "colze": true
+     }
+    ]
+   },
+   {
+    "id": "2.3",
+    "tipus": "arqueta",
+    "nom": "",
+    "previsions": [
+     {
+      "rosca": "2.5",
+      "colze": true
+     }
+    ]
+   },
+   {
+    "id": "E",
+    "tipus": "unio",
+    "nom": ""
+   },
+   {
+    "id": "EA",
+    "tipus": "edifici",
+    "nom": "Escola d'Arts",
+    "tap": "retractil"
+   },
+   {
+    "id": "CM",
+    "tipus": "edifici",
+    "nom": "Col·legi Mestre Agustí – Sala de Calderes",
+    "tap": "retractil"
+   },
+   {
+    "id": "VF",
+    "tipus": "edifici",
+    "nom": "Vestidor de Futbol",
+    "tap": "retractil"
+   }
+  ],
+  "trams": [
+   {
+    "id": "t1",
+    "de": "SC",
+    "a": "EM",
+    "codi": "HD20050",
+    "dist": 100
+   },
+   {
+    "id": "t2",
+    "de": "SC",
+    "a": "1.1",
+    "codi": "H225125",
+    "dist": 55
+   },
+   {
+    "id": "t3",
+    "de": "1.1",
+    "a": "P",
+    "codi": "H200110",
+    "dist": 35
+   },
+   {
+    "id": "t4",
+    "de": "1.1",
+    "a": "A",
+    "codi": "H20090",
+    "dist": 89
+   },
+   {
+    "id": "t5",
+    "de": "A",
+    "a": "1.2",
+    "codi": "H20090",
+    "dist": 89
+   },
+   {
+    "id": "t6",
+    "de": "1.2",
+    "a": "R",
+    "codi": "HD20063",
+    "dist": 25
+   },
+   {
+    "id": "t7",
+    "de": "1.2",
+    "a": "1.3",
+    "codi": "HD22575",
+    "dist": 33
+   },
+   {
+    "id": "t8",
+    "de": "1.3",
+    "a": "CT",
+    "codi": "HD20050",
+    "dist": 12
+   },
+   {
+    "id": "t9",
+    "de": "1.3",
+    "a": "B",
+    "codi": "HD22563",
+    "dist": 100
+   },
+   {
+    "id": "t10",
+    "de": "B",
+    "a": "C",
+    "codi": "HD22563",
+    "dist": 50
+   },
+   {
+    "id": "t11",
+    "de": "C",
+    "a": "D",
+    "codi": "HD22563",
+    "dist": 30
+   },
+   {
+    "id": "t12",
+    "de": "D",
+    "a": "1.4",
+    "codi": "HD22563",
+    "dist": 24.5
+   },
+   {
+    "id": "t13",
+    "de": "SC",
+    "a": "2.1",
+    "codi": "H200110",
+    "dist": 55
+   },
+   {
+    "id": "t14",
+    "de": "2.1",
+    "a": "Pv",
+    "codi": "HD20050",
+    "dist": 46
+   },
+   {
+    "id": "t15",
+    "de": "2.1",
+    "a": "AVF",
+    "codi": "H20090",
+    "dist": 195
+   },
+   {
+    "id": "t16",
+    "de": "AVF",
+    "a": "2.2",
+    "codi": "H20090",
+    "dist": 195
+   },
+   {
+    "id": "t17",
+    "de": "2.2",
+    "a": "2.3",
+    "codi": "H20090",
+    "dist": 30
+   },
+   {
+    "id": "t18",
+    "de": "2.3",
+    "a": "E",
+    "codi": "HD22575",
+    "dist": 83
+   },
+   {
+    "id": "t19",
+    "de": "E",
+    "a": "EA",
+    "codi": "HD22575",
+    "dist": 10
+   },
+   {
+    "id": "t20",
+    "de": "1.4",
+    "a": "CM",
+    "codi": "HD22563",
+    "dist": 27
+   },
+   {
+    "id": "t21",
+    "de": "AVF",
+    "a": "VF",
+    "codi": "HD20050",
+    "dist": 8
+   }
+  ]
+ },
+ "manual": {
+  "edits": {},
+  "afegides": [],
+  "esborrades": []
+ },
+ "rotllos": null,
+ "transport": {
+  "recollida": "9042 Desteldonk, Belgium",
+  "entrega": "",
+  "ofertes": [
+   {
+    "nom": "TransMec",
+    "preu": null
+   },
+   {
+    "nom": "Salvat",
+    "preu": null
+   }
+  ],
+  "triat": null
+ },
+ "tarifa": null
+}

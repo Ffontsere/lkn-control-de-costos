@@ -1,0 +1,390 @@
+{
+ "esquema": 1,
+ "app": "lkn-control-de-costos",
+ "plantilla": "terrendis",
+ "capcalera": {
+  "obra": "0012027 Xarxa Calor Canillo, Andorra",
+  "projecte": "Tubería preaislada",
+  "client": "",
+  "contacte": "",
+  "pressupost": "",
+  "data": "2026-12-14",
+  "observacions": [
+   "Precios por metrajes y cantidades definidas.",
+   "Única entrega. Entrega sobre tráiler.",
+   "Se considera dirección de destino sin limitación de acceso para tráiler.",
+   "Es responsabilidad del cliente la revisión y validación de las cantidades ofertadas.",
+   "Puntos fijos: la instalación de puntos fijos adecuadamente anclados a las extremidades del sistema es obligatoria.",
+   "Tapones retráctiles: para prevenir la penetración de aguas se deben usar tapones retráctiles en las extremidades no adheridas.",
+   "Precios netos (€/ud.). Impuestos no incluidos. Validez de la oferta: 60 días."
+  ]
+ },
+ "params": {
+  "tap_entrada": "proteccio",
+  "valvules_branca": true,
+  "sobrant_m": 2,
+  "tram_curt_m": 1,
+  "tram_curt_long_m": 1.5,
+  "max_rotllo_m": 100,
+  "coef_pvp": 4.4,
+  "dto1": 60,
+  "dto2": 0,
+  "marge_minim": 0.25,
+  "transport": 0
+ },
+ "xarxa": {
+  "punts": [
+   {
+    "id": "A7",
+    "tipus": "existent",
+    "nom": ""
+   },
+   {
+    "id": "H",
+    "tipus": "arqueta",
+    "nom": ""
+   },
+   {
+    "id": "HB",
+    "tipus": "edifici",
+    "nom": ""
+   },
+   {
+    "id": "A",
+    "tipus": "arqueta",
+    "nom": ""
+   },
+   {
+    "id": "B",
+    "tipus": "arqueta",
+    "nom": ""
+   },
+   {
+    "id": "C",
+    "tipus": "arqueta",
+    "nom": ""
+   },
+   {
+    "id": "D",
+    "tipus": "arqueta",
+    "nom": ""
+   },
+   {
+    "id": "A6",
+    "tipus": "existent",
+    "nom": ""
+   },
+   {
+    "id": "E16",
+    "tipus": "existent",
+    "nom": ""
+   },
+   {
+    "id": "E",
+    "tipus": "arqueta",
+    "nom": ""
+   },
+   {
+    "id": "F",
+    "tipus": "arqueta",
+    "nom": ""
+   },
+   {
+    "id": "I",
+    "tipus": "arqueta",
+    "nom": ""
+   },
+   {
+    "id": "J",
+    "tipus": "arqueta",
+    "nom": ""
+   },
+   {
+    "id": "K",
+    "tipus": "arqueta",
+    "nom": ""
+   },
+   {
+    "id": "HFA",
+    "tipus": "edifici",
+    "nom": ""
+   },
+   {
+    "id": "Ci",
+    "tipus": "edifici",
+    "nom": ""
+   },
+   {
+    "id": "G",
+    "tipus": "arqueta",
+    "nom": ""
+   },
+   {
+    "id": "Ed.14",
+    "tipus": "edifici",
+    "nom": ""
+   },
+   {
+    "id": "EA",
+    "tipus": "edifici",
+    "nom": ""
+   },
+   {
+    "id": "CR",
+    "tipus": "edifici",
+    "nom": ""
+   },
+   {
+    "id": "ACE",
+    "tipus": "edifici",
+    "nom": ""
+   },
+   {
+    "id": "GP",
+    "tipus": "edifici",
+    "nom": ""
+   },
+   {
+    "id": "Ed.13",
+    "tipus": "edifici",
+    "nom": ""
+   },
+   {
+    "id": "ET",
+    "tipus": "edifici",
+    "nom": ""
+   },
+   {
+    "id": "PcA",
+    "tipus": "edifici",
+    "nom": ""
+   },
+   {
+    "id": "HC",
+    "tipus": "edifici",
+    "nom": ""
+   },
+   {
+    "id": "ANF",
+    "tipus": "edifici",
+    "nom": ""
+   },
+   {
+    "id": "OT",
+    "tipus": "edifici",
+    "nom": ""
+   },
+   {
+    "id": "CB",
+    "tipus": "edifici",
+    "nom": ""
+   }
+  ],
+  "trams": [
+   {
+    "id": "t0",
+    "de": "A7",
+    "a": "H",
+    "codi": "H200110",
+    "dist": 7
+   },
+   {
+    "id": "t1",
+    "de": "H",
+    "a": "HB",
+    "codi": "H200110",
+    "dist": 45
+   },
+   {
+    "id": "t2",
+    "de": "A7",
+    "a": "A",
+    "codi": "H16090",
+    "dist": 21
+   },
+   {
+    "id": "t3",
+    "de": "A",
+    "a": "B",
+    "codi": "H16090",
+    "dist": 23
+   },
+   {
+    "id": "t4",
+    "de": "B",
+    "a": "C",
+    "codi": "H16090",
+    "dist": 23
+   },
+   {
+    "id": "t5",
+    "de": "C",
+    "a": "D",
+    "codi": "H16090",
+    "dist": 26
+   },
+   {
+    "id": "t6",
+    "de": "A6",
+    "a": "E16",
+    "codi": "H16090",
+    "dist": 8
+   },
+   {
+    "id": "t7",
+    "de": "D",
+    "a": "E",
+    "codi": "HD22575",
+    "dist": 24
+   },
+   {
+    "id": "t8",
+    "de": "E",
+    "a": "F",
+    "codi": "HD22575",
+    "dist": 12
+   },
+   {
+    "id": "t9",
+    "de": "H",
+    "a": "I",
+    "codi": "HD22575",
+    "dist": 7
+   },
+   {
+    "id": "t10",
+    "de": "I",
+    "a": "J",
+    "codi": "HD22575",
+    "dist": 23
+   },
+   {
+    "id": "t11",
+    "de": "K",
+    "a": "HFA",
+    "codi": "HD22575",
+    "dist": 5
+   },
+   {
+    "id": "t12",
+    "de": "K",
+    "a": "Ci",
+    "codi": "HD22575",
+    "dist": 25
+   },
+   {
+    "id": "t13",
+    "de": "A",
+    "a": "G",
+    "codi": "HD20063",
+    "dist": 9
+   },
+   {
+    "id": "t14",
+    "de": "G",
+    "a": "Ed.14",
+    "codi": "HD20063",
+    "dist": 6
+   },
+   {
+    "id": "t15",
+    "de": "I",
+    "a": "EA",
+    "codi": "HD20063",
+    "dist": 1
+   },
+   {
+    "id": "t16",
+    "de": "J",
+    "a": "CR",
+    "codi": "HD20063",
+    "dist": 1
+   },
+   {
+    "id": "t17",
+    "de": "E",
+    "a": "ACE",
+    "codi": "HD16050",
+    "dist": 1
+   },
+   {
+    "id": "t18",
+    "de": "F",
+    "a": "GP",
+    "codi": "HD16050",
+    "dist": 1
+   },
+   {
+    "id": "t19",
+    "de": "G",
+    "a": "Ed.13",
+    "codi": "HD16050",
+    "dist": 16
+   },
+   {
+    "id": "t20",
+    "de": "J",
+    "a": "ET",
+    "codi": "HD16050",
+    "dist": 7
+   },
+   {
+    "id": "t21",
+    "de": "K",
+    "a": "PcA",
+    "codi": "HD16050",
+    "dist": 30
+   },
+   {
+    "id": "t22",
+    "de": "B",
+    "a": "HC",
+    "codi": "HD14040",
+    "dist": 1
+   },
+   {
+    "id": "t23",
+    "de": "C",
+    "a": "ANF",
+    "codi": "HD14040",
+    "dist": 1
+   },
+   {
+    "id": "t24",
+    "de": "D",
+    "a": "OT",
+    "codi": "HD14032",
+    "dist": 1
+   },
+   {
+    "id": "t25",
+    "de": "F",
+    "a": "CB",
+    "codi": "HD14032",
+    "dist": 1
+   }
+  ]
+ },
+ "manual": {
+  "edits": {},
+  "afegides": [],
+  "esborrades": []
+ },
+ "rotllos": null,
+ "transport": {
+  "recollida": "9042 Desteldonk, Belgium",
+  "entrega": "Canillo, Andorra",
+  "ofertes": [
+   {
+    "nom": "TransMec",
+    "preu": null
+   },
+   {
+    "nom": "Salvat",
+    "preu": null
+   }
+  ],
+  "triat": null
+ },
+ "tarifa": null
+}

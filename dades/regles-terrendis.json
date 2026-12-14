@@ -1,0 +1,1132 @@
+{
+ "versio": 1,
+ "font": "Catàleg Terrendis Hiper Flexible ES 2022 + manual tècnic V3.0 (8.3)",
+ "rosques": {
+  "20": "0.75",
+  "25": "0.75",
+  "32": "1",
+  "40": "1.25",
+  "50": "1.5",
+  "63": "2",
+  "75": "2.5",
+  "90": "3",
+  "110": "4",
+  "125": "4"
+ },
+ "ordre_rosques": [
+  "0.75",
+  "1",
+  "1.25",
+  "1.5",
+  "2",
+  "2.5",
+  "3",
+  "4"
+ ],
+ "canonades": {
+  "H7525": {
+   "tipus": "H",
+   "jaqueta": 75,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 25,
+     "hc": "HC25/0.75M",
+     "hcx": "HC25x25",
+     "hlc": "HLC25x25",
+     "fp": "FP0.75"
+    }
+   ],
+   "dec": "DEC75/25",
+   "sec": "SEC/75"
+  },
+  "H11025": {
+   "tipus": "H",
+   "jaqueta": 110,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 25,
+     "hc": "HC25/0.75M",
+     "hcx": "HC25x25",
+     "hlc": "HLC25x25",
+     "fp": "FP0.75"
+    }
+   ],
+   "dec": "DEC110/25",
+   "sec": "SEC/110"
+  },
+  "H9032": {
+   "tipus": "H",
+   "jaqueta": 90,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 32,
+     "hc": "HC32/1M",
+     "hcx": "HC32x32",
+     "hlc": "HLC32x32",
+     "fp": "FP1"
+    }
+   ],
+   "dec": "DEC90/32",
+   "sec": "SEC/90"
+  },
+  "H11032": {
+   "tipus": "H",
+   "jaqueta": 110,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 32,
+     "hc": "HC32/1M",
+     "hcx": "HC32x32",
+     "hlc": "HLC32x32",
+     "fp": "FP1"
+    }
+   ],
+   "dec": "DEC110/32",
+   "sec": "SEC/110"
+  },
+  "H9040": {
+   "tipus": "H",
+   "jaqueta": 90,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 40,
+     "hc": "HC40/1.25M",
+     "hcx": "HC40x40",
+     "hlc": "HLC40x40",
+     "fp": "FP1.25"
+    }
+   ],
+   "dec": "DEC90/40",
+   "sec": "SEC/90"
+  },
+  "H11040": {
+   "tipus": "H",
+   "jaqueta": 110,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 40,
+     "hc": "HC40/1.25M",
+     "hcx": "HC40x40",
+     "hlc": "HLC40x40",
+     "fp": "FP1.25"
+    }
+   ],
+   "dec": "DEC110/40",
+   "sec": "SEC/110"
+  },
+  "H14040": {
+   "tipus": "H",
+   "jaqueta": 140,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 40,
+     "hc": "HC40/1.25M",
+     "hcx": "HC40x40",
+     "hlc": "HLC40x40",
+     "fp": "FP1.25"
+    }
+   ],
+   "dec": "DEC140/40",
+   "sec": "SEC/140-S"
+  },
+  "H14050": {
+   "tipus": "H",
+   "jaqueta": 140,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 50,
+     "hc": "HC50/1.5M",
+     "hcx": "HC50x50",
+     "hlc": "HLC50x50",
+     "fp": "FP1.5"
+    }
+   ],
+   "dec": "DEC140/50",
+   "sec": "SEC/140"
+  },
+  "H16050": {
+   "tipus": "H",
+   "jaqueta": 160,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 50,
+     "hc": "HC50/1.5M",
+     "hcx": "HC50x50",
+     "hlc": "HLC50x50",
+     "fp": "FP1.5"
+    }
+   ],
+   "dec": "DEC160/50",
+   "sec": "SEC/160-S"
+  },
+  "H14063": {
+   "tipus": "H",
+   "jaqueta": 140,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 63,
+     "hc": "HC63/2M",
+     "hcx": "HC63x63",
+     "hlc": "HLC63x63",
+     "fp": "FP2"
+    }
+   ],
+   "dec": "DEC140/63",
+   "sec": "SEC/140"
+  },
+  "H16063": {
+   "tipus": "H",
+   "jaqueta": 160,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 63,
+     "hc": "HC63/2M",
+     "hcx": "HC63x63",
+     "hlc": "HLC63x63",
+     "fp": "FP2"
+    }
+   ],
+   "dec": "DEC160/63",
+   "sec": "SEC/160"
+  },
+  "H16075": {
+   "tipus": "H",
+   "jaqueta": 160,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 75,
+     "hc": "HC75/2.5M",
+     "hcx": "HC75x75",
+     "hlc": "HLC75x75",
+     "fp": "FP2.5"
+    }
+   ],
+   "dec": "DEC160/75",
+   "sec": "SEC/160"
+  },
+  "H20075": {
+   "tipus": "H",
+   "jaqueta": 200,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 75,
+     "hc": "HC75/2.5M",
+     "hcx": "HC75x75",
+     "hlc": "HLC75x75",
+     "fp": "FP2.5"
+    }
+   ],
+   "dec": "DEC200/75",
+   "sec": "SEC/200-S"
+  },
+  "H16090": {
+   "tipus": "H",
+   "jaqueta": 160,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 90,
+     "hc": "HC90/3M",
+     "hcx": "HC90x90",
+     "hlc": "HLC90x90",
+     "fp": "FP3"
+    }
+   ],
+   "dec": "DEC160/90",
+   "sec": "SEC/160"
+  },
+  "H20090": {
+   "tipus": "H",
+   "jaqueta": 200,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 90,
+     "hc": "HC90/3M",
+     "hcx": "HC90x90",
+     "hlc": "HLC90x90",
+     "fp": "FP3"
+    }
+   ],
+   "dec": "DEC200/90",
+   "sec": "SEC/200-S"
+  },
+  "H22590": {
+   "tipus": "H",
+   "jaqueta": 225,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 90,
+     "hc": "HC90/3M",
+     "hcx": "HC90x90",
+     "hlc": "HLC90x90",
+     "fp": "FP3"
+    }
+   ],
+   "dec": "DEC225/90",
+   "sec": "SEC/225"
+  },
+  "H200110": {
+   "tipus": "H",
+   "jaqueta": 200,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 110,
+     "hc": "HC110/4M",
+     "hcx": "HC110x110",
+     "hlc": "HLC110x110",
+     "fp": "FP4"
+    }
+   ],
+   "dec": "DEC200/110",
+   "sec": "SEC/200-S"
+  },
+  "H225110": {
+   "tipus": "H",
+   "jaqueta": 225,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 110,
+     "hc": "HC110/4M",
+     "hcx": "HC110x110",
+     "hlc": "HLC110x110",
+     "fp": "FP4"
+    }
+   ],
+   "dec": "DEC225/110",
+   "sec": "SEC/225"
+  },
+  "H200125": {
+   "tipus": "H",
+   "jaqueta": 200,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 125,
+     "hc": "HC125/4M",
+     "hcx": "HC125x125",
+     "hlc": "HLC125x125",
+     "fp": "FP4"
+    }
+   ],
+   "dec": "DEC200/125",
+   "sec": "SEC/200"
+  },
+  "H225125": {
+   "tipus": "H",
+   "jaqueta": 225,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 125,
+     "hc": "HC125/4M",
+     "hcx": "HC125x125",
+     "hlc": "HLC125x125",
+     "fp": "FP4"
+    }
+   ],
+   "dec": "DEC225/125",
+   "sec": "SEC/225"
+  },
+  "HD14025": {
+   "tipus": "HD",
+   "jaqueta": 140,
+   "tubs": 1,
+   "portadors": [
+    {
+     "d": 25,
+     "hc": "HC25/0.75M",
+     "hcx": "HC25x25",
+     "hlc": "HLC25x25",
+     "fp": "FP0.75"
+    },
+    {
+     "d": 25,
+     "hc": "HC25/0.75M",
+     "hcx": "HC25x25",
+     "hlc": "HLC25x25",
+     "fp": "FP0.75"
+    }
+   ],
+   "dec": "DECD140/25",
+   "sec": "SECD/140"
+  },
+  "HD16025": {
+   "tipus": "HD",
+   "jaqueta": 160,
+   "tubs": 1,
+   "portadors": [
+    {
+     "d": 25,
+     "hc": "HC25/0.75M",
+     "hcx": "HC25x25",
+     "hlc": "HLC25x25",
+     "fp": "FP0.75"
+    },
+    {
+     "d": 25,
+     "hc": "HC25/0.75M",
+     "hcx": "HC25x25",
+     "hlc": "HLC25x25",
+     "fp": "FP0.75"
+    }
+   ],
+   "dec": "DECD160/25",
+   "sec": "SECD/160"
+  },
+  "HD14032": {
+   "tipus": "HD",
+   "jaqueta": 140,
+   "tubs": 1,
+   "portadors": [
+    {
+     "d": 32,
+     "hc": "HC32/1M",
+     "hcx": "HC32x32",
+     "hlc": "HLC32x32",
+     "fp": "FP1"
+    },
+    {
+     "d": 32,
+     "hc": "HC32/1M",
+     "hcx": "HC32x32",
+     "hlc": "HLC32x32",
+     "fp": "FP1"
+    }
+   ],
+   "dec": "DECD140/32",
+   "sec": "SECD/140"
+  },
+  "HD16032": {
+   "tipus": "HD",
+   "jaqueta": 160,
+   "tubs": 1,
+   "portadors": [
+    {
+     "d": 32,
+     "hc": "HC32/1M",
+     "hcx": "HC32x32",
+     "hlc": "HLC32x32",
+     "fp": "FP1"
+    },
+    {
+     "d": 32,
+     "hc": "HC32/1M",
+     "hcx": "HC32x32",
+     "hlc": "HLC32x32",
+     "fp": "FP1"
+    }
+   ],
+   "dec": "DECD160/32",
+   "sec": "SECD/160"
+  },
+  "HD14040": {
+   "tipus": "HD",
+   "jaqueta": 140,
+   "tubs": 1,
+   "portadors": [
+    {
+     "d": 40,
+     "hc": "HC40/1.25M",
+     "hcx": "HC40x40",
+     "hlc": "HLC40x40",
+     "fp": "FP1.25"
+    },
+    {
+     "d": 40,
+     "hc": "HC40/1.25M",
+     "hcx": "HC40x40",
+     "hlc": "HLC40x40",
+     "fp": "FP1.25"
+    }
+   ],
+   "dec": "DECD140/40",
+   "sec": "SECD/140"
+  },
+  "HD16040": {
+   "tipus": "HD",
+   "jaqueta": 160,
+   "tubs": 1,
+   "portadors": [
+    {
+     "d": 40,
+     "hc": "HC40/1.25M",
+     "hcx": "HC40x40",
+     "hlc": "HLC40x40",
+     "fp": "FP1.25"
+    },
+    {
+     "d": 40,
+     "hc": "HC40/1.25M",
+     "hcx": "HC40x40",
+     "hlc": "HLC40x40",
+     "fp": "FP1.25"
+    }
+   ],
+   "dec": "DECD160/40",
+   "sec": "SECD/160"
+  },
+  "HD16050": {
+   "tipus": "HD",
+   "jaqueta": 160,
+   "tubs": 1,
+   "portadors": [
+    {
+     "d": 50,
+     "hc": "HC50/1.5M",
+     "hcx": "HC50x50",
+     "hlc": "HLC50x50",
+     "fp": "FP1.5"
+    },
+    {
+     "d": 50,
+     "hc": "HC50/1.5M",
+     "hcx": "HC50x50",
+     "hlc": "HLC50x50",
+     "fp": "FP1.5"
+    }
+   ],
+   "dec": "DECD160/50",
+   "sec": "SECD/160"
+  },
+  "HD20050": {
+   "tipus": "HD",
+   "jaqueta": 200,
+   "tubs": 1,
+   "portadors": [
+    {
+     "d": 50,
+     "hc": "HC50/1.5M",
+     "hcx": "HC50x50",
+     "hlc": "HLC50x50",
+     "fp": "FP1.5"
+    },
+    {
+     "d": 50,
+     "hc": "HC50/1.5M",
+     "hcx": "HC50x50",
+     "hlc": "HLC50x50",
+     "fp": "FP1.5"
+    }
+   ],
+   "dec": "DECD200/50",
+   "sec": "SECD/200-S"
+  },
+  "HD20063": {
+   "tipus": "HD",
+   "jaqueta": 200,
+   "tubs": 1,
+   "portadors": [
+    {
+     "d": 63,
+     "hc": "HC63/2M",
+     "hcx": "HC63x63",
+     "hlc": "HLC63x63",
+     "fp": "FP2"
+    },
+    {
+     "d": 63,
+     "hc": "HC63/2M",
+     "hcx": "HC63x63",
+     "hlc": "HLC63x63",
+     "fp": "FP2"
+    }
+   ],
+   "dec": "DECD200/63",
+   "sec": "SECD/200"
+  },
+  "HD22563": {
+   "tipus": "HD",
+   "jaqueta": 225,
+   "tubs": 1,
+   "portadors": [
+    {
+     "d": 63,
+     "hc": "HC63/2M",
+     "hcx": "HC63x63",
+     "hlc": "HLC63x63",
+     "fp": "FP2"
+    },
+    {
+     "d": 63,
+     "hc": "HC63/2M",
+     "hcx": "HC63x63",
+     "hlc": "HLC63x63",
+     "fp": "FP2"
+    }
+   ],
+   "dec": "DECD225/63",
+   "sec": "SECD/225"
+  },
+  "HD22575": {
+   "tipus": "HD",
+   "jaqueta": 225,
+   "tubs": 1,
+   "portadors": [
+    {
+     "d": 75,
+     "hc": "HC75/2.5M",
+     "hcx": "HC75x75",
+     "hlc": "HLC75x75",
+     "fp": "FP2.5"
+    },
+    {
+     "d": 75,
+     "hc": "HC75/2.5M",
+     "hcx": "HC75x75",
+     "hlc": "HLC75x75",
+     "fp": "FP2.5"
+    }
+   ],
+   "dec": "DECD225/75",
+   "sec": "SECD/225"
+  },
+  "S7525": {
+   "tipus": "S",
+   "jaqueta": 75,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 25,
+     "hc": "SC25/0.75M",
+     "hcx": "SC25x25",
+     "hlc": null,
+     "fp": "FP0.75"
+    }
+   ],
+   "dec": "DEC75/25",
+   "sec": "SEC/75"
+  },
+  "S9032": {
+   "tipus": "S",
+   "jaqueta": 90,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 32,
+     "hc": "SC32/1M",
+     "hcx": "SC32x32",
+     "hlc": null,
+     "fp": "FP1"
+    }
+   ],
+   "dec": "DEC90/32",
+   "sec": "SEC/90"
+  },
+  "S14032": {
+   "tipus": "S",
+   "jaqueta": 140,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 32,
+     "hc": "SC32/1M",
+     "hcx": "SC32x32",
+     "hlc": null,
+     "fp": "FP1"
+    }
+   ],
+   "dec": "DEC140/32",
+   "sec": "SEC/140-S"
+  },
+  "S16032": {
+   "tipus": "S",
+   "jaqueta": 160,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 32,
+     "hc": "SC32/1M",
+     "hcx": "SC32x32",
+     "hlc": null,
+     "fp": "FP1"
+    }
+   ],
+   "dec": "DEC160/32",
+   "sec": "SEC/160-S"
+  },
+  "S9040": {
+   "tipus": "S",
+   "jaqueta": 90,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 40,
+     "hc": "SC40/1.25M",
+     "hcx": "SC40x40",
+     "hlc": null,
+     "fp": "FP1.25"
+    }
+   ],
+   "dec": "DEC90/40",
+   "sec": "SEC/90"
+  },
+  "S14040": {
+   "tipus": "S",
+   "jaqueta": 140,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 40,
+     "hc": "SC40/1.25M",
+     "hcx": "SC40x40",
+     "hlc": null,
+     "fp": "FP1.25"
+    }
+   ],
+   "dec": "DEC140/40",
+   "sec": "SEC/140-S"
+  },
+  "S16040": {
+   "tipus": "S",
+   "jaqueta": 160,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 40,
+     "hc": "SC40/1.25M",
+     "hcx": "SC40x40",
+     "hlc": null,
+     "fp": "FP1.25"
+    }
+   ],
+   "dec": "DEC160/40",
+   "sec": "SEC/160-S"
+  },
+  "S14050": {
+   "tipus": "S",
+   "jaqueta": 140,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 50,
+     "hc": "SC50/1.5M",
+     "hcx": "SC50x50",
+     "hlc": null,
+     "fp": "FP1.5"
+    }
+   ],
+   "dec": "DEC140/50",
+   "sec": "SEC/140"
+  },
+  "S16050": {
+   "tipus": "S",
+   "jaqueta": 160,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 50,
+     "hc": "SC50/1.5M",
+     "hcx": "SC50x50",
+     "hlc": null,
+     "fp": "FP1.5"
+    }
+   ],
+   "dec": "DEC160/50",
+   "sec": "SEC/160-S"
+  },
+  "S14063": {
+   "tipus": "S",
+   "jaqueta": 140,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 63,
+     "hc": "SC63/2M",
+     "hcx": "SC63x63",
+     "hlc": null,
+     "fp": "FP2"
+    }
+   ],
+   "dec": "DEC140/63",
+   "sec": "SEC/140"
+  },
+  "S16063": {
+   "tipus": "S",
+   "jaqueta": 160,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 63,
+     "hc": "SC63/2M",
+     "hcx": "SC63x63",
+     "hlc": null,
+     "fp": "FP2"
+    }
+   ],
+   "dec": "DEC160/63",
+   "sec": "SEC/160"
+  },
+  "S16075": {
+   "tipus": "S",
+   "jaqueta": 160,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 75,
+     "hc": "SC75/2.5M",
+     "hcx": "SC75x75",
+     "hlc": null,
+     "fp": "FP2.5"
+    }
+   ],
+   "dec": "DEC160/75",
+   "sec": "SEC/160"
+  },
+  "S20075": {
+   "tipus": "S",
+   "jaqueta": 200,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 75,
+     "hc": "SC75/2.5M",
+     "hcx": "SC75x75",
+     "hlc": null,
+     "fp": "FP2.5"
+    }
+   ],
+   "dec": "DEC200/75",
+   "sec": "SEC/200-S"
+  },
+  "S16090": {
+   "tipus": "S",
+   "jaqueta": 160,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 90,
+     "hc": "SC90/3M",
+     "hcx": "SC90x90",
+     "hlc": null,
+     "fp": "FP3"
+    }
+   ],
+   "dec": "DEC160/90",
+   "sec": "SEC/160"
+  },
+  "S20090": {
+   "tipus": "S",
+   "jaqueta": 200,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 90,
+     "hc": "SC90/3M",
+     "hcx": "SC90x90",
+     "hlc": null,
+     "fp": "FP3"
+    }
+   ],
+   "dec": "DEC200/90",
+   "sec": "SEC/200-S"
+  },
+  "S200110": {
+   "tipus": "S",
+   "jaqueta": 200,
+   "tubs": 2,
+   "portadors": [
+    {
+     "d": 110,
+     "hc": "SC110/4M",
+     "hcx": "SC110x110",
+     "hlc": null,
+     "fp": "FP4"
+    }
+   ],
+   "dec": "DEC200/110",
+   "sec": "SEC/200-S"
+  },
+  "SD1402520": {
+   "tipus": "SD",
+   "jaqueta": 140,
+   "tubs": 1,
+   "portadors": [
+    {
+     "d": 25,
+     "hc": "SC25/0.75M",
+     "hcx": "SC25x25",
+     "hlc": null,
+     "fp": "FP0.75"
+    },
+    {
+     "d": 20,
+     "hc": "SC20/0.75M",
+     "hcx": "SC20x20",
+     "hlc": null,
+     "fp": "FP0.75"
+    }
+   ],
+   "dec": "DECD140/2520",
+   "sec": "SECD/140"
+  },
+  "SD16025": {
+   "tipus": "SD",
+   "jaqueta": 160,
+   "tubs": 1,
+   "portadors": [
+    {
+     "d": 25,
+     "hc": "SC25/0.75M",
+     "hcx": "SC25x25",
+     "hlc": null,
+     "fp": "FP0.75"
+    },
+    {
+     "d": 25,
+     "hc": "SC25/0.75M",
+     "hcx": "SC25x25",
+     "hlc": null,
+     "fp": "FP0.75"
+    }
+   ],
+   "dec": "DECD160/25",
+   "sec": "SECD/160"
+  },
+  "SD1403225": {
+   "tipus": "SD",
+   "jaqueta": 140,
+   "tubs": 1,
+   "portadors": [
+    {
+     "d": 32,
+     "hc": "SC32/1M",
+     "hcx": "SC32x32",
+     "hlc": null,
+     "fp": "FP1"
+    },
+    {
+     "d": 25,
+     "hc": "SC25/0.75M",
+     "hcx": "SC25x25",
+     "hlc": null,
+     "fp": "FP0.75"
+    }
+   ],
+   "dec": "DECD140/3225",
+   "sec": "SECD/140"
+  },
+  "SD1603225": {
+   "tipus": "SD",
+   "jaqueta": 160,
+   "tubs": 1,
+   "portadors": [
+    {
+     "d": 32,
+     "hc": "SC32/1M",
+     "hcx": "SC32x32",
+     "hlc": null,
+     "fp": "FP1"
+    },
+    {
+     "d": 25,
+     "hc": "SC25/0.75M",
+     "hcx": "SC25x25",
+     "hlc": null,
+     "fp": "FP0.75"
+    }
+   ],
+   "dec": "DECD160/3225",
+   "sec": "SECD/160"
+  },
+  "SD1604025": {
+   "tipus": "SD",
+   "jaqueta": 160,
+   "tubs": 1,
+   "portadors": [
+    {
+     "d": 40,
+     "hc": "SC40/1.25M",
+     "hcx": "SC40x40",
+     "hlc": null,
+     "fp": "FP1.25"
+    },
+    {
+     "d": 25,
+     "hc": "SC25/0.75M",
+     "hcx": "SC25x25",
+     "hlc": null,
+     "fp": "FP0.75"
+    }
+   ],
+   "dec": "DECD160/4025",
+   "sec": "SECD/160"
+  },
+  "SD1605025": {
+   "tipus": "SD",
+   "jaqueta": 160,
+   "tubs": 1,
+   "portadors": [
+    {
+     "d": 50,
+     "hc": "SC50/1.5M",
+     "hcx": "SC50x50",
+     "hlc": null,
+     "fp": "FP1.5"
+    },
+    {
+     "d": 25,
+     "hc": "SC25/0.75M",
+     "hcx": "SC25x25",
+     "hlc": null,
+     "fp": "FP0.75"
+    }
+   ],
+   "dec": "DECD160/5025",
+   "sec": "SECD/160"
+  },
+  "SD1605032": {
+   "tipus": "SD",
+   "jaqueta": 160,
+   "tubs": 1,
+   "portadors": [
+    {
+     "d": 50,
+     "hc": "SC50/1.5M",
+     "hcx": "SC50x50",
+     "hlc": null,
+     "fp": "FP1.5"
+    },
+    {
+     "d": 32,
+     "hc": "SC32/1M",
+     "hcx": "SC32x32",
+     "hlc": null,
+     "fp": "FP1"
+    }
+   ],
+   "dec": "DECD160/5032",
+   "sec": "SECD/160"
+  }
+ },
+ "reductors": [
+  "RB1/0.75",
+  "RB1.25/0.75",
+  "RB1.25/1",
+  "RB1.5/0.75",
+  "RB1.5/1",
+  "RB1.5/1.25",
+  "RB2/0.75",
+  "RB2/1",
+  "RB2/1.25",
+  "RB2/1.5",
+  "RB2.5/1.25",
+  "RB2.5/1.5",
+  "RB2.5/2",
+  "RB3/1",
+  "RB3/1.25",
+  "RB3/1.5",
+  "RB3/2",
+  "RB3/2.5",
+  "RB4/2",
+  "RB4/2.5",
+  "RB4/3"
+ ],
+ "kits": {
+  "I": {
+   "75": "SIS90/75",
+   "90": "SIS90/75",
+   "110": "SIS110",
+   "140": "SIS140",
+   "160": "SIS160",
+   "200": "SIS200",
+   "225": "SIS225"
+  },
+  "T": [
+   {
+    "max_jaqueta": 140,
+    "codi": "TIK140/90"
+   },
+   {
+    "max_jaqueta": 225,
+    "codi": "TIK225/140"
+   }
+  ],
+  "H": [
+   {
+    "max_jaqueta": 225,
+    "codi": "HIK225/140"
+   }
+  ],
+  "L": [
+   {
+    "max_jaqueta": 225,
+    "codi": "LIK225/140"
+   }
+  ],
+  "cambra": {
+   "codi": "UIC225/140",
+   "maniguets": {
+    "110": "SSL110/125",
+    "140": "SSL160/180",
+    "160": "SSL160/180",
+    "200": "SSL225/250",
+    "225": "SSL225/250"
+   }
+  }
+ },
+ "pesos": {
+  "HC25/0.75M": 0.19,
+  "HC32/1M": 0.32,
+  "HC40/1.25M": 0.55,
+  "HC50/1.5M": 0.64,
+  "HC63/2M": 1.13,
+  "HC75/2.5M": 1.68,
+  "HC90/3M": 2.59,
+  "HC110/4M": 4.05,
+  "HC125/4M": 5.16,
+  "HC25x25": 0.27,
+  "HC32x32": 0.44,
+  "HC40x40": 0.82,
+  "HC50x50": 0.99,
+  "HC63x63": 1.69,
+  "HC75x75": 2.64,
+  "HC90x90": 4.01,
+  "HC110x110": 6.35,
+  "HC125x125": 8.1,
+  "SIS90/75": 1.8,
+  "SIS110": 1.9,
+  "SIS140": 3,
+  "SIS160": 4,
+  "SIS200": 6,
+  "SIS225": 7.3,
+  "TIK140/90": 5.5,
+  "TIK225/140": 9,
+  "HIK225/140": 15,
+  "LIK225/140": 7.5,
+  "UIC225/140": 55,
+  "SSL110/125": 0.2,
+  "SSL160/180": 0.3,
+  "SSL225/250": 0.35
+ },
+ "defectes": {
+  "tap_entrada": "proteccio",
+  "valvules_branca": false,
+  "sobrant_m": 2,
+  "tram_curt_m": 1,
+  "tram_curt_long_m": 1.5,
+  "max_rotllo_m": 100,
+  "coef_pvp": 4.4,
+  "dto1": 60,
+  "dto1_canonada": 60,
+  "dto1_accessoris": 60,
+  "dto2": 0,
+  "marge_minim": 0.25
+ }
+}
