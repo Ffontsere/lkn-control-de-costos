@@ -2,7 +2,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 const arrel = new URL('../', import.meta.url);
 const llegeix = p => readFileSync(new URL(p, arrel), 'utf8');
-const moduls = ['regles', 'xarxa', 'volums', 'costos', 'fitxer', 'tarifa', 'esquema', 'planol', 'document', 'app'].map(m =>
+const moduls = ['regles', 'xarxa', 'volums', 'costos', 'fitxer', 'tarifa', 'esquema', 'planol', 'logo', 'document', 'app'].map(m =>
   `// ---- ${m}.js\n` + llegeix(`src/${m}.js`).replace(/^import .*$/gm, '').replace(/^export (?=(async )?function|const)/gm, ''));
 const codi = [
   `const REGLES = ${llegeix('dades/regles-terrendis.json').trim()};`,

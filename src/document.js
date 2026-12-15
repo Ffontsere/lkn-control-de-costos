@@ -4,6 +4,7 @@ import { canonada } from './regles.js';
 import { TIPUS_PUNT, metresTram } from './xarxa.js';
 import { estilCanonades, tracTram, numTram, ROSCA_TXT, simbol } from './esquema.js';
 import { rotllosDelTram } from './volums.js';
+import { LOGO_PRINT } from './logo.js';
 
 const escD = v => String(v ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const fmtD = v => (Math.round(v * 10) / 10).toLocaleString('ca-ES');
@@ -59,7 +60,7 @@ function miniEsquema(g, punt, estils) {
 }
 
 function cap(o, sub) {
-  return `<header class="doc-cap"><h1>${escD(o.capcalera.obra)}</h1>${sub ? `<h2>${escD(sub)}</h2>` : ''}</header>`;
+  return `<header class="doc-cap"><img class="doc-logo" src="${LOGO_PRINT}" alt="LKN Sistemes"><h1>${escD(o.capcalera.obra)}</h1>${sub ? `<h2>${escD(sub)}</h2>` : ''}</header>`;
 }
 
 function llegendes(xarxa, estils) {
