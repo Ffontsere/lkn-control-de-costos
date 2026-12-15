@@ -4,6 +4,7 @@ import { canonada, filaCanonada, canonadaDeFila, validaRegles } from './regles.j
 import { llegeixTarifa } from './tarifa.js';
 import { distribueix, svgEsquema, simbol, liniesMaterial, estilCanonades, tracTram, numTram, ROSCA_TXT } from './esquema.js';
 import { documentEsquema } from './document.js';
+import { LOGO_PRINT } from './logo.js';
 import { recorregut, longitudPlanol, llocEtiqueta, escalaDe, planolBuit } from './planol.js';
 import { TIPUS_PUNT, validaXarxa, generaMaterial, metresTram } from './xarxa.js';
 import { proposaRotllos, calculaVolums } from './volums.js';
@@ -840,20 +841,42 @@ function grupsClient() {
 }
 const dtoComb = l => (1 - (1 - l.dto1 / 100) * (1 - l.dto2 / 100)) * 100;
 
-function exportaClient() {
+async function exportaClient() {
   const h = S.oferta.capcalera, t = S.calc.costos.totals;
-  const files = [['Oferta'], [], ['Obra', h.obra], ['Proyecto', h.projecte], ['Cliente', h.client], ['Contacto', h.contacte], ['Nº Oferta', h.pressupost], ['Fecha', h.data], [],
-    ['Lin', 'Código', 'Descripción', 'Uds.', 'UM', 'Precio', '% Dto.', 'Neto total']];
-  let n = 0;
+  const nom = `${aaaammdd(h.data)} Oferta ${netNom(h.obra) || 'Terrendis'}.xlsx`;
+  const dades = [['Obra', h.obra], ['Proyecto', h.projecte], ['Cliente', h.client], ['Contacto', h.contacte], ['Nº Oferta', h.pressupost], ['Fecha', h.data], []];
+  const cap = ['Lin', 'Código', 'Descripción', 'Uds.', 'UM', 'Precio', '% Dto.', 'Neto total'];
+  const cos = []; let n = 0;
   for (const g of grupsClient()) {
-    files.push(['', '', g.titol]);
-    for (const l of g.linies) files.push([++n, l.codi, l.desc, round(l.qt, 2), l.um, round(l.pvp, 2), round(dtoComb(l), 2), round(l.vendaTotal, 2)]);
+    cos.push({ titol: g.titol });
+    for (const l of g.linies) cos.push({ fila: [++n, l.codi, l.desc, round(l.qt, 2), l.um, round(l.pvp, 2), round(dtoComb(l), 2), round(l.vendaTotal, 2)] });
   }
-  files.push([], ['', '', 'Total neto', '', '', '', '', round(t.venda, 2)], [], ['Observaciones'], ...h.observacions.map(x => ['', x]));
-  const ws = XLSX.utils.aoa_to_sheet(files);
-  ws['!cols'] = [{ wch: 5 }, { wch: 14 }, { wch: 60 }, { wch: 8 }, { wch: 5 }, { wch: 10 }, { wch: 8 }, { wch: 12 }];
-  const wb = XLSX.utils.book_new(); XLSX.utils.book_append_sheet(wb, ws, 'Oferta');
-  XLSX.writeFile(wb, `${aaaammdd(h.data)} Oferta ${netNom(h.obra) || 'Terrendis'}.xlsx`);
+  const amplades = [5, 14, 60, 8, 5, 10, 8, 12];
+  if (typeof ExcelJS === 'undefined') { // sense ExcelJS (no s'ha pogut carregar): Excel sense logo
+    const files = [['Oferta'], [], ...dades, cap, ...cos.map(c => c.fila ?? ['', '', c.titol]), [], ['', '', 'Total neto', '', '', '', '', round(t.venda, 2)], [], ['Observaciones'], ...h.observacions.map(x => ['', x])];
+    const ws = XLSX.utils.aoa_to_sheet(files); ws['!cols'] = amplades.map(wch => ({ wch }));
+    const wb = XLSX.utils.book_new(); XLSX.utils.book_append_sheet(wb, ws, 'Oferta'); XLSX.writeFile(wb, nom);
+    return avisa('No s\'ha pogut carregar ExcelJS: l\'Excel surt sense logo');
+  }
+  const wb = new ExcelJS.Workbook(), ws = wb.addWorksheet('Oferta', { views: [{ showGridLines: false }] });
+  ws.columns = amplades.map(width => ({ width }));
+  ws.addImage(wb.addImage({ base64: LOGO_PRINT.slice(LOGO_PRINT.indexOf(',') + 1), extension: 'png' }), { tl: { col: 0, row: 0 }, ext: { width: 135, height: 49 } });
+  for (let i = 0; i < 4; i++) ws.addRow([]);
+  ws.getRow(1).height = ws.getRow(2).height = 21;
+  const negreta = r => { r.font = { bold: true }; };
+  ws.getCell('C2').value = 'Oferta'; ws.getCell('C2').font = { bold: true, size: 16, color: { argb: 'FF00843D' } };
+  for (const d of dades) { const r = ws.addRow(d.length ? ['', d[0], d[1]] : []); if (d.length) r.getCell(2).font = { bold: true }; }
+  const rc = ws.addRow(cap);
+  rc.eachCell(c => { c.font = { bold: true, color: { argb: 'FFFFFFFF' } }; c.fill = { type: 'pattern', pattern: 'solid', fgColor: { argb: 'FF00843D' } }; c.alignment = { horizontal: [4, 6, 7, 8].includes(+c.col) ? 'right' : 'left' }; });
+  for (const c of cos) {
+    if (c.titol) { const r = ws.addRow(['', '', c.titol]); negreta(r); r.eachCell({ includeEmpty: true }, x => { x.fill = { type: 'pattern', pattern: 'solid', fgColor: { argb: 'FFE3F2E9' } }; }); }
+    else { const r = ws.addRow(c.fila); r.getCell(6).numFmt = r.getCell(8).numFmt = '#,##0.00'; r.getCell(7).numFmt = '0.00'; r.getCell(4).numFmt = '#,##0.##'; }
+  }
+  ws.addRow([]);
+  const rt = ws.addRow(['', '', 'Total neto', '', '', '', '', round(t.venda, 2)]); negreta(rt); rt.getCell(8).numFmt = '#,##0.00';
+  ws.addRow([]); negreta(ws.addRow(['Observaciones']));
+  for (const x of h.observacions) ws.addRow(['', x]);
+  baixa(new Blob([await wb.xlsx.writeBuffer()], { type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' }), nom);
 }
 const round = (v, d) => Math.round(v * 10 ** d) / 10 ** d;
 
@@ -893,7 +916,7 @@ function imprimeixClient() {
   const h = S.oferta.capcalera, t = S.calc.costos.totals;
   let n = 0;
   $('#imprimible').innerHTML = `
-    <div class="cap-oferta"><div><b>LKN Sistemes</b><br>Oferta ${esc(h.pressupost)}</div>
+    <div class="cap-oferta"><div><img src="${LOGO_PRINT}" alt="LKN Sistemes">Oferta ${esc(h.pressupost)}</div>
       <table><tr><th>Obra</th><td>${esc(h.obra)}</td></tr><tr><th>Proyecto</th><td>${esc(h.projecte)}</td></tr>
       <tr><th>Cliente</th><td>${esc(h.client)}</td></tr><tr><th>Contacto</th><td>${esc(h.contacte)}</td></tr><tr><th>Fecha</th><td>${esc(h.data)}</td></tr></table></div>
     <table class="linies"><thead><tr><th>Lin</th><th>Código</th><th>Descripción</th><th>Uds.</th><th>UM</th><th>Precio</th><th>% Dto.</th><th>Neto total</th></tr></thead>
